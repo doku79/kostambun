@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investasi Kos Eksklusif Tambun Selatan | Doku Propertindo.Id</title>
+    
+    <meta name="description" content="Investasi Kos Eksklusif di Tambun Selatan. Aset properti produktif dengan hunian terisi penuh. Siap berikan profit setiap bulan tanpa henti.">
+    <meta property="og:title" content="Investasi Kos Eksklusif Tambun Selatan | Doku Propertindo.Id">
+    <meta property="og:description" content="Miliki aset passive income di lokasi emas industri Tambun Selatan. Bangunan kokoh, cashflow langsung jalan. Jadwalkan survey sekarang!">
+    <meta property="og:image" content="WhatsApp Image 2026-02-11 at 08.31.15 (1).jpeg">
+    <meta property="og:type" content="website">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy-deep: #0f172a;
+            --gold-elegant: #b89550;
+            --wa-green: #25D366;
+            --light-cream: #fafafa;
+            --text-gray: #4b5563;
+        }
+
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #ffffff;
+            color: var(--navy-deep);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* HEADER - NAVIGASI */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            transition: all 0.4s ease-in-out;
+            background: transparent;
+        }
+
+        header.scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            padding: 12px 6%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span.doku { color: #ffffff; transition: 0.4s; }
+        .logo span.id { color: var(--gold-elegant); }
+
+        header.scrolled .logo span.doku { color: var(--navy-deep); }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)),
+                        url('WhatsApp Image 2026-02-11 at 08.31.15 (1).jpeg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero-inner h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(36px, 6vw, 68px);
+            margin-bottom: 15px;
+            line-height: 1.1;
+        }
+
+        .hero-inner p {
+            font-size: clamp(16px, 2vw, 24px);
+            max-width: 800px;
+            margin: 0 auto 35px;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        /* BUTTONS */
+        .cta-btn {
+            background: var(--gold-elegant);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 20px rgba(184, 149, 80, 0.3);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-3px);
+            background: #a68445;
+            box-shadow: 0 15px 30px rgba(184, 149, 80, 0.5);
+        }
+
+        /* SECTION KETERANGAN */
+        .section-info {
+            padding: 100px 8%;
+            background: var(--light-cream);
+        }
+
+        .title-wrapper {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .title-wrapper h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .line {
+            width: 60px;
+            height: 4px;
+            background: var(--gold-elegant);
+            margin: 0 auto;
+        }
+
+        .grid-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+            border-bottom: 3px solid transparent;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold-elegant);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.07);
+        }
+
+        .feature-card h3 {
+            color: var(--gold-elegant);
+            font-size: 22px;
+            margin-top: 0;
+        }
+
+        /* GALLERY MEDIA */
+        .gallery-section {
+            padding: 80px 4%;
+        }
+
+        .media-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 280px);
+            gap: 15px;
+        }
+
+        .media-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            cursor: pointer;
+            background: #000;
+        }
+
+        .media-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+        
+        .media-item img, .media-item video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.7s cubic-bezier(0.19, 1, 0.22, 1);
+        }
+
+        .media-item:hover img, .media-item:hover video {
+            transform: scale(1.1);
+            opacity: 0.8;
+        }
+
+        /* NEW: LOCATION SECTION STYLES */
+        .location-section {
+            padding: 100px 8%;
+            background: var(--light-cream);
+        }
+
+        .map-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+            border: 1px solid #e2e8f0;
+        }
+
+        /* SURVEY FORM STYLES */
+        .survey-section {
+            padding: 100px 8%;
+            background: #ffffff;
+        }
+
+        .survey-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 15px;
+            box-shadow: 0 30px 60px rgba(15, 23, 42, 0.1);
+            border: 1px solid #f1f5f9;
+        }
+
+        .survey-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .form-group.full-width {
+            grid-column: span 2;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--navy-deep);
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input, .form-group textarea {
+            padding: 16px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 15px;
+            background: #f8fafc;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold-elegant);
+            background: #fff;
+            box-shadow: 0 0 0 4px rgba(184, 149, 80, 0.1);
+        }
+
+        /* LIGHTBOX ZOOM */
+        #lightbox {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(15, 23, 42, 0.98);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            cursor: pointer;
+        }
+
+        #lightbox-content {
+            max-width: 90%;
+            max-height: 85vh;
+            border-radius: 8px;
+            animation: smoothZoom 0.5s ease;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        }
+
+        @keyframes smoothZoom {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        /* COPYWRITING NAMPOL */
+        .closing-section {
+            background: var(--navy-deep);
+            color: white;
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .closing-box {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .closing-box h2 {
+            font-size: clamp(28px, 4vw, 42px);
+            margin-bottom: 25px;
+            color: var(--gold-elegant);
+        }
+
+        /* FLOATING WHATSAPP */
+        .floating-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--wa-green);
+            color: white;
+            padding: 14px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 700;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+            z-index: 1001;
+            transition: 0.3s;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.05);
+            background: #20ba5a;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 50px 0;
+            text-align: center;
+            background: #0a101d;
+            color: #64748b;
+            border-top: 1px solid #1e293b;
+        }
+
+        footer b { color: var(--gold-elegant); font-size: 18px; }
+
+        /* RESPONSIVE */
+        @media (max-width: 992px) {
+            .grid-features { grid-template-columns: 1fr; }
+            .media-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+            .media-item:nth-child(1) { grid-column: span 2; height: 350px; }
+            .media-item { height: 200px; }
+            .survey-form { grid-template-columns: 1fr; }
+            .form-group.full-width { grid-column: span 1; }
+            .survey-container { padding: 40px 25px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header id="navbar">
+    <a href="#" class="logo">
+        <span class="doku">Doku Propertindo</span><span class="id">.Id</span>
+    </a>
+    <a href="https://wa.me/628156743843?text=Halo%20Doku%20Propertindo.Id%2C%20saya%20ingin%20info%20lebih%20lanjut%20mengenai%20Kos%20di%20Tambun%20Selatan." class="cta-btn" style="padding: 10px 25px; font-size: 13px;">Dapatkan Penawaran</a>
+</header>
+
+<section class="hero">
+    <div class="hero-inner">
+        <h1>MESIN UANG NYATA <br> DI TAMBUN SELATAN</h1>
+        <p>Aset Properti Produktif dengan Hunian Terisi Penuh. Siap Berikan Anda Profit Setiap Bulan Tanpa Henti.</p>
+        <a href="#survey" class="cta-btn">Amankan Slot Survey Anda</a>
+    </div>
+</section>
+
+<section class="section-info">
+    <div class="title-wrapper">
+        <h2>Keuntungan Investasi Anda</h2>
+        <div class="line"></div>
+    </div>
+    
+    <div class="grid-features">
+        <div class="feature-card">
+            <h3>🏢 Passive Income Pasti</h3>
+            <p>Kos sudah beroperasi dengan manajemen yang tertata. Begitu serah terima, aliran uang masuk (Cashflow) langsung menjadi milik Anda.</p>
+        </div>
+        <div class="feature-card">
+            <h3>💎 Lokasi 'Emas' Industri</h3>
+            <p>Terletak di kawasan premium Tambun Selatan yang dikelilingi pusat industri, menjamin permintaan sewa kamar selalu tinggi.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🏗️ Bangunan 2 Lantai Kokoh</h3>
+            <p>Desain arsitektur modern yang memaksimalkan sirkulasi udara dan cahaya, membuat penghuni betah tinggal lama.</p>
+        </div>
+        <div class="feature-card">
+            <h3>📈 Kenaikan Nilai Aset</h3>
+            <p>Bukan sekadar kos, ini adalah tanah di lokasi strategis yang harganya terus meroket. Investasi yang jauh lebih aman.</p>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section">
+    <div class="title-wrapper">
+        <h2>Visual Eksklusif Unit</h2>
+        <div class="line"></div>
+    </div>
+    
+    <div class="media-grid">
+        <div class="media-item" onclick="zoomIn(this)">
+            <img src="WhatsApp Image 2026-02-11 at 08.31.15 (1).jpeg" alt="Eksklusif Kos">
+        </div>
+        <div class="media-item" onclick="zoomIn(this)">
+            <video muted loop autoplay><source src="WhatsApp Video 2026-02-11 at 08.31.16 (1).mp4"></video>
+        </div>
+        <div class="media-item" onclick="zoomIn(this)">
+            <img src="WhatsApp Image 2026-02-11 at 08.31.16.jpeg" alt="Kamar Kos">
+        </div>
+        <div class="media-item" onclick="zoomIn(this)">
+            <video muted loop autoplay><source src="WhatsApp Video 2026-02-11 at 08.31.16.mp4"></video>
+       </div>
+       <div class="media-item" onclick="zoomIn(this)">
+            <img src="WhatsApp Image 2026-02-11 at 08.31.15.png" alt="Tampak Depan Kos Eksklusif Tambun Selatan">
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section">
+    <div class="title-wrapper">
+        <h2>Titik Lokasi Properti</h2>
+        <div class="line"></div>
+        <p style="margin-top:20px; color: var(--text-gray);">
+            Akses lokasi real-time melalui Google Maps di bawah ini.
+        </p>
+    </div>
+
+    <div style="width:100%; border-radius:15px; overflow:hidden; box-shadow:0 20px 40px rgba(0,0,0,0.08);">
+        <iframe 
+            src="https://maps.google.com/maps?q=Jl.%20Karya%20Bakti%201%20No.290%2C%20RT.RW.%20004%2FRW.010%20kel%2C%20Jatimulya%2C%20Kec.%20Tambun%20Sel.%2C%20Kota%20Bks%2C%20Jawa%20Barat%2017512%2C%20Indonesia&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <div style="text-align:center; margin-top:25px;">
+        <a href="https://maps.google.com/maps/search/Jl.%20Karya%20Bakti%201%20No.290%2C%20RT.RW.%20004%2FRW.010%20kel%2C%20Jatimulya%2C%20Kec.%20Tambun%20Sel.%2C%20Kota%20Bks%2C%20Jawa%20Barat%2017512%2C%20Indonesia/@-6.282856459327182,107.01717048883438,17z?hl=id" 
+           target="_blank" 
+           class="cta-btn">
+            Buka di Google Maps
+        </a>
+    </div>
+</section>
+
+
+<section class="survey-section" id="survey">
+    <div class="title-wrapper">
+        <h2>Jadwalkan Survey Lokasi</h2>
+        <div class="line"></div>
+        <p style="margin-top: 20px; color: var(--text-gray);">Silakan lengkapi data di bawah ini untuk mengatur jadwal kunjungan eksklusif Anda.</p>
+    </div>
+
+    <div class="survey-container">
+        <form class="survey-form" action="https://wa.me/628156743843" method="get" target="_blank">
+            <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" name="nama" placeholder="Contoh: Bapak/Ibu Ahmad" required>
+            </div>
+            <div class="form-group">
+                <label>Nomor WhatsApp</label>
+                <input type="text" name="whatsapp" placeholder="Contoh: 0812xxxxxxx" required>
+            </div>
+            <div class="form-group full-width">
+                <label>Domisili Saat Ini</label>
+                <input type="text" name="domisili" placeholder="Contoh: Jakarta Selatan" required>
+            </div>
+            <div class="form-group full-width">
+                <label>Rencana Tanggal & Jam Survey</label>
+                <textarea name="jadwal" rows="3" placeholder="Contoh: Sabtu, 15 Feb - Jam 10:00 WIB" required></textarea>
+            </div>
+            
+            <input type="hidden" name="text" id="wa_text" value="">
+            
+            <button type="submit" class="cta-btn full-width" style="border: none; cursor: pointer; width: 100%;" onclick="sendToWA(event)">
+                Konfirmasi Jadwal Survey via WhatsApp
+            </button>
+        </form>
+    </div>
+</section>
+
+<section class="closing-section">
+    <div class="closing-box">
+        <h2>Kesempatan Terbatas Hanya Untuk 1 Pembeli Tercepat!</h2>
+        <p style="font-size: 20px; margin-bottom: 40px; opacity: 0.8;">Properti dengan <i>yield</i> tinggi di lokasi strategis tidak akan bertahan lama di pasar.</p>
+        
+        <a href="https://wa.me/628156743843?text=Halo%20Doku%20Propertindo.Id%2C%20saya%20sangat%20tertarik%20dengan%20properti%20Kos%20Tambun%20Selatan%20ini.%20Bisa%20jadwalkan%20untuk%20survey%20lokasi%3F" class="cta-btn">Hubungi Admin - Konsultasi Gratis</a>
+        
+        <p style="margin-top: 30px; font-size: 14px; color: #94a3b8;">*Data aman, kami menjamin privasi Anda sepenuhnya.</p>
+    </div>
+</section>
+
+<footer>
+    <p><b>Doku Propertindo.Id</b></p>
+    <p>&copy; 2026 Jual Kos Tambun Selatan. All Rights Reserved.</p>
+    <p style="margin-top: 10px; font-size: 12px; letter-spacing: 1px;">PROFESIONAL • TERPERCAYA • REALISTIS</p>
+</footer>
+
+<div id="lightbox" onclick="this.style.display='none'">
+    <div id="lightbox-wrap"></div>
+</div>
+
+<a href="https://wa.me/628156743843?text=Halo%20Doku%20Propertindo.Id%2C%20saya%20melihat%20penawaran%20Kos%20di%20Tambun%20Selatan.%20Boleh%20minta%20info%20lengkapnya%3F" class="floating-wa" target="_blank">
+    <span>Chat Kami</span>
+</a>
+
+<script>
+    window.addEventListener('scroll', function() {
+        const nav = document.getElementById('navbar');
+        if (window.scrollY > 80) {
+            nav.classList.add('scrolled');
+        } else {
+            nav.classList.remove('scrolled');
+        }
+    });
+
+    function zoomIn(element) {
+        const lightbox = document.getElementById('lightbox');
+        const wrap = document.getElementById('lightbox-wrap');
+        wrap.innerHTML = '';
+        
+        let content;
+        if (element.querySelector('img')) {
+            content = document.createElement('img');
+            content.src = element.querySelector('img').src;
+        } else {
+            content = document.createElement('video');
+            content.src = element.querySelector('source').src;
+            content.controls = true;
+            content.autoplay = true;
+        }
+        
+        content.id = 'lightbox-content';
+        wrap.appendChild(content);
+        lightbox.style.display = 'flex';
+    }
+
+    function sendToWA(e) {
+        e.preventDefault();
+        const nama = document.getElementsByName('nama')[0].value;
+        const wa = document.getElementsByName('whatsapp')[0].value;
+        const domisili = document.getElementsByName('domisili')[0].value;
+        const jadwal = document.getElementsByName('jadwal')[0].value;
+
+        const message = `Halo Doku Propertindo.Id, saya ingin mengajukan Jadwal Survey:\n\n` +
+                        `Nama: ${nama}\n` +
+                        `WhatsApp: ${wa}\n` +
+                        `Domisili: ${domisili}\n` +
+                        `Rencana Survey: ${jadwal}\n\n` +
+                        `Mohon konfirmasi jadwal tersebut. Terima kasih.`;
+        
+        const waUrl = `https://wa.me/628156743843?text=${encodeURIComponent(message)}`;
+        window.open(waUrl, '_blank');
+    }
+</script>
+
+</body>
+</html>
